@@ -1,5 +1,11 @@
 # @asenajs/asena-drizzle
 
+## 4.2.0
+
+### Minor Changes
+
+- 72fb651: Add `@asenajs/asena-drizzle/arch` architecture rules
+
 ## 4.1.2
 
 ### Patch Changes
