@@ -9,11 +9,13 @@
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
-      "import": "./dist/index.js"
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
     },
     "./arch": {
       "types": "./dist/lib/arch/index.d.ts",
-      "import": "./dist/lib/arch/index.js"
+      "import": "./dist/lib/arch/index.js",
+      "default": "./dist/lib/arch/index.js"
     },
     "./package.json": "./package.json"
   },
